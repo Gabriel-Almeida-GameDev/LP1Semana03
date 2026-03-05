@@ -1,5 +1,7 @@
 ﻿using System;
+using System.Reflection;
 using System.Runtime.Serialization;
+using System.Security.Cryptography.X509Certificates;
 
 namespace CyberHack
 {
@@ -7,23 +9,19 @@ namespace CyberHack
     {
         private static void Main(string[] args)
         {
-            enum HackTool
-            {
-                BruteForce,
-                Phishing,
-                Backdoor,
-                ZeroDay,
-                AIOveride,
-                QuantumExploit
-            }
+           
+            string prompt1 = Console.ReadLine();
+            string prompt2 = Console.ReadLine();
 
-            enum SystemType
+            SystemType Target;
+
+            Target = prompt1
+
+            if (Target = SystemType.CorporateServer)
             {
-                CorporateServer,
-                BankDatabase,
-                SmartCityCore,
-                MiliraryAI
+                
             }
+            
         }
     }
 }
