@@ -1,4 +1,5 @@
 ﻿using System;
+using System.Runtime.Serialization;
 
 namespace CyberHack
 {
@@ -6,7 +7,23 @@ namespace CyberHack
     {
         private static void Main(string[] args)
         {
-            Console.WriteLine("Hello LP!");
+            enum HackTool
+            {
+                BruteForce,
+                Phishing,
+                Backdoor,
+                ZeroDay,
+                AIOveride,
+                QuantumExploit
+            }
+
+            enum SystemType
+            {
+                CorporateServer,
+                BankDatabase,
+                SmartCityCore,
+                MiliraryAI
+            }
         }
     }
 }
